@@ -19,8 +19,12 @@ Each folder holds one project. Run a solution with `python3 -m unittest` from in
 
 ## Notes
 
-This repository is my coursework. The task descriptions belong to ALX, so only my solutions are kept here.
+The task descriptions belong to ALX and are not kept here.
 
-## Author
+## Credits
+
+The code in all four folders is by Bezaleel Olakunori, from [B3zaleel/alx-backend-user-data](https://github.com/B3zaleel/alx-backend-user-data).
+
+## Repository kept by
 
 Yusuf Muibi, [github.com/yusuf-muibi](https://github.com/yusuf-muibi)
